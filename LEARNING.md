@@ -43,5 +43,7 @@ Phases 0-2 changed to Do on 2026-12-14: the learner chose to work through Book V
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
 | 2026-12-14 | 00/01-dev-environment | 3/3 | Ran verify.py with system python3 vs .venv; found per-interpreter packages. Needed a smaller example to get the version-digits parsing question. |
+| 2026-12-14 | 00/02-git-and-collaboration | 2/3 | Forked via `gh repo fork --remote`, pushed `my-progress` but forgot `-u`; fixed tracking. Missed why checkpoints go in .gitignore. |
 
 ## Review queue
+- 00/02-git-and-collaboration: why `.pt`/`.pth`/`.safetensors` belong in .gitignore (size, regenerable; not secrets/fixtures)
