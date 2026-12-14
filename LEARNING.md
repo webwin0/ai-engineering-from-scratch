@@ -1,0 +1,47 @@
+# My AI Engineering Path
+<!-- Managed by the ai-engineering-from-scratch learning skills.
+     Repo: https://github.com/rohitg00/ai-engineering-from-scratch -->
+
+## Mission
+Career change into AI engineering. By the end, build an agent.
+
+## Placement
+- Date: 2026-11-14
+- Score: 6/10 (Math & Statistics 2/2, Classical ML 1/2, Deep Learning 1/2, NLP & Transformers 0/2, Applied AI 2/2)
+- Entry point: Phase 7: Transformers Deep Dive
+- Pace: ~5 h/week
+
+## Path
+| Phase | Name | Status | Est. hours |
+|-------|------|--------|------------|
+| 0 | Setup & Tooling | Do | 10 |
+| 1 | Math Foundations | Do | 32 |
+| 2 | ML Fundamentals | Do | 32 |
+| 3 | Deep Learning Core | Review | 15 |
+| 4 | Computer Vision | Skip | -- |
+| 5 | NLP — Foundations to Advanced | Review | 30 |
+| 6 | Speech & Audio | Skip | -- |
+| 7 | Transformers Deep Dive | Do | 14 |
+| 8 | Generative AI | Do | 14 |
+| 9 | Reinforcement Learning | Do | 13 |
+| 10 | LLMs from Scratch | Do | 26 |
+| 11 | LLM Engineering | Do | 19 |
+| 12 | Multimodal AI | Do | 65 |
+| 13 | Tools & Protocols | Do | 76 |
+| 14 | Agent Engineering | Do | 55 |
+| 15 | Autonomous Systems | Do | 20 |
+| 16 | Multi-Agent & Swarms | Do | 28 |
+| 17 | Infrastructure & Production | Do | 34 |
+| 18 | Ethics, Safety & Alignment | Do | 31 |
+| 19 | Capstone Projects | Do | 620 |
+| | **Total (Review + Do)** | | **1134** |
+
+Phase 5 is marked Review rather than Skip because NLP & Transformers scored 0/2.
+Phases 0-2 changed to Do on 2026-12-14: the learner chose to work through Book Vol 1 (Foundations) in full before the placement entry point. Hours are the sum of each lesson's `**Time:**` estimate.
+
+## Progress log
+| Date | Lesson | Quiz | Note |
+|------|--------|------|------|
+| 2026-12-14 | 00/01-dev-environment | 3/3 | Ran verify.py with system python3 vs .venv; found per-interpreter packages. Needed a smaller example to get the version-digits parsing question. |
+
+## Review queue
