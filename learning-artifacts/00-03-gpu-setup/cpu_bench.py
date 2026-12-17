@@ -9,7 +9,6 @@ a = torch.randn(size, size)
 b = torch.randn(size, size)
 
 
-
 for i in range(2):
   start = time.time()
   _ = a @ b
