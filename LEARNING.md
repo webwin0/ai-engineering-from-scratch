@@ -14,7 +14,7 @@ Career change into AI engineering. By the end, build an agent.
 ## Path
 | Phase | Name | Status | Est. hours |
 |-------|------|--------|------------|
-| 0 | Setup & Tooling | Do | 10 |
+| 0 | Setup & Tooling | Done | 10 |
 | 1 | Math Foundations | Do | 32 |
 | 2 | ML Fundamentals | Do | 32 |
 | 3 | Deep Learning Core | Review | 15 |
@@ -53,9 +53,12 @@ Phases 0-2 changed to Do on 2026-12-14: the learner chose to work through Book V
 | 2026-12-17 | 00/09-data-management | 3/3 | Ran code/data_utils.py in .venv (rotten_tomatoes 8530 rows; 500-row sample CSV 59,539 B vs Parquet 41,350 B). Did not see why tuning on test inflates accuracy until the exam-ticket analogy. make_splits: first got test_size=0.9, fixed to 0.2/0.5 after a hint; asked what a seed is, then got reproducible splits. Asked why Parquet is smaller: shown RLE on label (1500 B to 55 B) and Snappy on text. |
 | 2026-12-18 | 00/10-terminal-and-shell | 3/3 | Uses fish 3.7: bash `for ... done` and the bash functions in shell_aliases.sh do not run there. Got stderr bypassing `>` and `|`, but `> a.log 2>&1` vs `2>&1 > b.log` only made sense after a step-by-step table (2>&1 copies where stdout points now). Installed tmux, ran 3 panes, detached/reattached (counter ran ahead). Got `ssh -L 7000:localhost:6006`. Exercise 3: first awk without grep, then `tail \| grep`, fixed to `grep \| tail \| awk`. Exercises 2 (aliases in fish) and 4 left for later. |
 | 2026-12-18 | 00/11-linux-for-ai | 3/3 | Already on Ubuntu 24.04, so skipped nav/apt basics. Read rwxrwxr-x as 775 and predicted `sudo ./hi.sh` fails without any x bit while `bash hi.sh` works; fixed hi.sh with chmod +x (664 to 775). du on ~/.cache: guessed google-chrome as largest (1.9G), correct; said only "wrong order" for plain sort, shown 2G < 900M lexically. kill -9: said checkpoint is lost, but did not give the SIGTERM-first order until shown. |
+| 2026-12-19 | 00/12-debugging-and-profiling | 3/3 | Lost on the 2.3026 = -ln(1/10) loss question and on the NaN chain until loss/backward/step were explained; asked what a tensor is (no PyTorch basics yet). Then predicted batch 3 stays NaN (scratchpad nan_chain.py) and put detect_nan between backward and step. Got n^3 = 125x with randn inside the Timer; under cProfile read tottime 0.602 as the matmul (= own cpu_bench 0.60) and the 0.272 gap as randn. TensorBoard, tracemalloc, VS Code debugger (exercises 3-5) left for later. |
+| 2026-12-19 | 00/13-python-for-ai-engineering | 1/2 | Got aliasing (`backup = weights`) but said "values are copied"; shown `x is y` is True for ints, rebinding vs mutation. Fixed mutable default as `bucket or []`: missed `=None` (TypeError) and that `[]` is falsy, so `or` drops a caller's empty list. Missed `if x % 2` truthiness ([4, 16] then [1, 9, 25]); comprehensions and dataclasses were new. Thought the check inside a generator fires at the call; real run showed it fires at the first `for`. Lost on train-only standardizer until the mean 2.0 vs 4.0 example; nearest centroid and squared_distance new, explained on 4 toy points. Quiz: picked [2, 1] for add(1); add(2) (append order). NumPy 0.95 ms vs 40.39 ms. Exercises 1-5 left for later. |
 
 ## Review queue
 - 00/02-git-and-collaboration: why `.pt`/`.pth`/`.safetensors` belong in .gitignore (size, regenerable; not secrets/fixtures) (recalled correctly in warm-up 2026-12-16)
 - 00/03-gpu-setup-and-cloud: `nvidia-smi` is the command that shows NVIDIA GPU status (picked a non-existent torch.cuda.list_devices()) (recalled correctly in warm-up 2026-12-16)
 - 00/04-apis-and-keys: rate limit returns HTTP 429, client must wait and retry (picked "queued automatically") (recalled correctly in warm-up 2026-12-16)
 - 00/05-jupyter-notebooks: `%timeit` runs many loops and averages, `%%time` runs the cell once (picked "%timeit = single line, %%time = whole notebook") (recalled correctly in warm-up 2026-12-16)
+- 00/13-python-for-ai-engineering: mutable default `def add(item, bucket=[])` returns `[1, 2]` after add(1); add(2), since `append` adds at the end (picked [2, 1]); also `[]` is falsy, so use `if bucket is None`, not `bucket or []`
